@@ -1,0 +1,1 @@
+The Model is divided into a couple of different parts: the first and most important part of which is the 
