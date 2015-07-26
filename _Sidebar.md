@@ -1,1 +1,2 @@
-[[API docs|http://jpchanson.github.io/BeSeenium/docs/html/index.html]]
+[[BeSeenium API docs|http://jpchanson.github.io/BeSeenium/docs/html/index.html]]
+[[Selenium WebDriver API|http://www.seleniumhq.org/projects/webdriver/]]
