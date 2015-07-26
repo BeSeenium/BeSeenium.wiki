@@ -8,4 +8,4 @@ The Model consists of  BeSeenium.model(and sub packages). The classes contained 
 The Controller is contained in the BeSeenium.controller package. It provides factory classes for the creation of Actions and ActionData objects as well as an ActionController class that stores a series of Actions and executes them sequentially(a test case).
 
 ###[[View|View]]
-The View is contained in the BeSeenium.view package. The design and structure is yet to be decided, but as it currently stands the idea is to use the Jetty servlet contained
+The View is contained in the BeSeenium.view package. The design and structure is yet to be decided, but as it currently stands the idea is to use the [[Jetty servlet container|http://www.eclipse.org/jetty/documentation/current/]] to hold servlets and static html to provide gui functionality.
