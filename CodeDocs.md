@@ -1,4 +1,3 @@
-#Introduction
 The code is divided into three main areas: Model, View and Controller. I've never really been sure what the official stance is regarding MVC, it doesnt appear to be a pattern(in the sense of command, singleton etc) as much as a way of organising code in a logical way and making sure that the coupling between these code sections is as minimal as possible. This is the way in which 'MVC' is used in this project. In addition to this, a GOF [[command pattern|https://dzone.com/articles/design-patterns-command]](java tutorial) distributed over all three sections, this will be explained later.
 
 ###[[Model|Model]]
