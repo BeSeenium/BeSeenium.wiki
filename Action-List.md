@@ -201,7 +201,36 @@ In order for the following actions to be succesful a FindElementsBy... action **
 ***Index:*** which element to send keystrokes to: -1 = all elements, 0 = first element, 1 = second element etc.  
 ***Returns:*** verification of submission.
 
-#Summary Table
-|Action Name           |Input Parameter                           |Index                                     |
-|----------------------|------------------------------------------|------------------------------------------|
-|||
+#Summary Table(Alphabetical)
+|Action Name                 |Input Parameter                     |Index                                     |
+|----------------------------|------------------------------------|------------------------------------------|
+|BrowerQuit                  ||
+|Clear                       ||
+|Click                       ||
+|FindElementsByClass         ||
+|FindElementsByCss           ||
+|FindElementsById            ||
+|FindElementsByLinkTxt       ||
+|FindElementsByName          ||
+|FindElementsByPartialLinkTxt||
+|FindElementsByTagName       ||
+|FindElementsByXpath         ||
+|GetAttribute                ||
+|GetCssValue                 ||
+|GetLocation                 ||
+|GetPageSrc                  ||
+|GetSize                     ||
+|GetTagName                  ||
+|GetText                     ||
+|GetTitle                    ||
+|GetURL                      ||
+|IsDisplayed                 ||
+|IsEnabled                   ||
+|IsSelected                  ||
+|NavigateBack                ||
+|NavigateForward             ||
+|PageClose                   ||
+|PageGet                     ||
+|RefreshPage                 ||
+|SendKeys                    ||
+|Submit                      ||
