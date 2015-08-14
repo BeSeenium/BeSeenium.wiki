@@ -19,8 +19,8 @@ Here follows a summary of the available actions(sorted alphabetically), followed
 ##Summary table(alphabetical)
 |Action Name                 |Input Parameter                       |Index                                   |
 |----------------------------|--------------------------------------|----------------------------------------|
-|[BrowerQuit](#browserQuit)|none |none|
-|Clear|none|-1=all elements, 0=first element etc|
+|[BrowerQuit](#Action-List#browserQuit)|none |none|
+|[Clear](#Action-List#clear)|none|-1=all elements, 0=first element etc|
 |Click|none|-1=all elements, 0=first element etc|
 |FindElementsByClass|string representing 'class'|-1=all elements, 0=first element etc|
 |FindElementsByCss|CSS selector|-1=all elements, 0=first element etc|
