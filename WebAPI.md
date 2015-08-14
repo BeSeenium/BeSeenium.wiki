@@ -1,4 +1,24 @@
 The WebAPI uses only HTTP GET requests and responses to these as its structure to transfer data too-and-from the user, each request is individual and has no bearing on any other request made to a BeSeenium instance, and no user state is stored at any point.
 
 The general form of that these requests take is:
+
 `<yourIP>:<portNo>/results?browser=<browser choice>&capabilities=<capabilities list>&addActions=<action list>`
+
+This will be broken down and explained for you in the following sections.
+
+###URL
+The first part, `<yourIP>:<portNo>/results` is simply the IP address and port number that BeSeenium is running on followed by /results e.g. `localhost:1337/results` if you were running BeSeenium on your local machine on port 1337.
+
+###Query String
+Everything following the URL is the Query string, this is where the magic happens. Currently there are 3 URL parameters that can be populated in order to write a test:
+
+####[[browser|Implemented Browser List]]
+`<yourIP>:<portNo>/results?`**`browser=<browser choice>`**`&capabilities=<capabilities list>&addActions=<action list>` This URL paramter defines the browser instance that you would like to run the test on, example browser strings are: **firefox, noWindows, and remote**. In the above URL just replace `<browser choice>` with one of [[these|Implemented Browser List]] browser strings.
+
+####[[addActions|Action List]]
+`<yourIP>:<portNo>/results?`**`browser=<browser choice>`**`&capabilities=<capabilities list>&addActions=<action list>` This URL parameter defines the actions that you would like to perform, and the order that you would like to perform them in
+
+####[[capabilities(optional)|Capabilities List]]
+
+
+###Example Tests
