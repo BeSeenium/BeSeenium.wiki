@@ -24,7 +24,7 @@ The index may have a different meaning for certain actions so make sure that you
 #Action List
 Here follows a summary of the available actions(sorted alphabetically), followed by a detailed listing of available commands(sorted by scope). It is worth noting that, in general, all values returned are descriptive strings.
 
-##Summary table(alphabetical)
+##Summary table
 |Action Name                 |Input Parameter                       |Index                                   |
 |----------------------------|--------------------------------------|----------------------------------------|
 |[BrowerQuit](Action-List#browserquit)|none |none|
