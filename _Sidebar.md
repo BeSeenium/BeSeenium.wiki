@@ -5,5 +5,5 @@
 - <a target="_blank" href="http://jpchanson.github.io/BeSeenium/docs/html/index.html">Class level documentation</a>
 
 ##Useful Links
-- [[Selenium WebDriver API|http://www.seleniumhq.org/projects/webdriver/]]
-- [[Jetty Docs|http://www.eclipse.org/jetty/documentation/current/]]
+- <a target="_blank" href="http://www.seleniumhq.org/projects/webdriver/">Selenium WebDriver docs</a>
+- <a target="_blank" href="http://www.eclipse.org/jetty/documentation/current/"></a>
