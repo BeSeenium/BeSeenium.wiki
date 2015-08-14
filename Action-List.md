@@ -19,7 +19,7 @@ Here follows a summary of the available actions(sorted alphabetically), followed
 ##Summary table(alphabetical)
 |Action Name                 |Input Parameter                       |Index                                   |
 |----------------------------|--------------------------------------|----------------------------------------|
-|[BrowerQuit](Action-List#browserQuit)|none |none|
+|[BrowerQuit](Action-List#browserquit)|none |none|
 |[Clear](Action-List#clear)|none|-1=all elements, 0=first element etc|
 |[Click](Action-List#click)|none|-1=all elements, 0=first element etc|
 |FindElementsByClass|string representing 'class'|-1=all elements, 0=first element etc|
