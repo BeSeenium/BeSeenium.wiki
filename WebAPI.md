@@ -16,7 +16,9 @@ Everything following the URL is the Query string, this is where the magic happen
 `<yourIP>:<portNo>/results?`**`browser=<browser choice>`**`&capabilities=<capabilities list>&addActions=<action list>` This URL paramter defines the browser instance that you would like to run the test on, example browser strings are: **firefox, noWindows, and remote**. In the above URL just replace `<browser choice>` with one of [[these|Implemented Browser List]] browser strings.
 
 ####[[addActions|Action List]]
-`<yourIP>:<portNo>/results?`**`browser=<browser choice>`**`&capabilities=<capabilities list>&addActions=<action list>` This URL parameter defines the actions that you would like to perform, and the order that you would like to perform them in
+`<yourIP>:<portNo>/results?`**`browser=<browser choice>`**`&capabilities=<capabilities list>&addActions=<action list>` This URL parameter defines a list actions that you would like to perform, and the order that you would like to perform them in. This query string takes the form `name1+inputParameter1+index1|name2+inputParameter2+index2|...|nameN+inputParameterN+indexN`
+where the each action is seperated by a pipe '|' and each action argument is seperated by a plus '+'. It is worth noting that not every action requires an input parameter or index but you can refer to the [[list|Action List]] for a complete description of the various Actions and their required arguments.
+Lastly, the order in which you define actions in this URL parameter also defines the order in which they are executed.
 
 ####[[capabilities(optional)|Capabilities List]]
 
