@@ -1,3 +1,4 @@
+[test](Action List#submit)
 #Introduction
 There are different types of Action that you can use in your test: Page-Scope actions, Element-Scope actions and Browser-Scope actions each operating in their own particular scope i.e. Page-Scope actions operate on an entire web page and either have zero dependancies or require you to be on a valid web page. Element-Scope actions operate on a HTML element, in order for these actions to work you must have previously defined a Page-Scope action that finds an element. Browser-Scope actions perform some kind of browser functionality and generally have no dependancies.
 
