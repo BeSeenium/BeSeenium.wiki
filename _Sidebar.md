@@ -2,7 +2,7 @@
 - [[Home|Home]]
 - [[User Documentation|User Documentation]]
 - [[Dev Documentation|Developer Documentation]]
-- [[BeSeenium Code documentation|http://jpchanson.github.io/BeSeenium/docs/html/index.html]]
+- <a target="_blank" href="http://jpchanson.github.io/BeSeenium/docs/html/index.html">Class level documentation</a>
 
 ##Useful Links
 - [[Selenium WebDriver API|http://www.seleniumhq.org/projects/webdriver/]]
