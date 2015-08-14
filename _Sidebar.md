@@ -6,4 +6,4 @@
 
 ##Useful Links
 - <a target="_blank" href="http://www.seleniumhq.org/projects/webdriver/">Selenium WebDriver docs</a>
-- <a target="_blank" href="http://www.eclipse.org/jetty/documentation/current/"></a>
+- <a target="_blank" href="http://www.eclipse.org/jetty/documentation/current/">Jetty docs</a>
