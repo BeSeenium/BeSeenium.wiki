@@ -39,9 +39,9 @@ Here follows a summary of the available actions(sorted alphabetically), followed
 |[GetText](Action-List#gettext)|none|-1=all elements, 0=first element etc|
 |[GetTitle](Action-List#gettitle)|none|none|
 |[GetURL](Action-List#geturl)|none|none|
-|[IsDisplayed](Action-List#getisdisplayed)|none|-1=all elements, 0=first element etc|
-|[IsEnabled](Action-List#getisenabled)|none|-1=all elements, 0=first element etc|
-|[IsSelected](Action-List#getisselected)|none|-1=all elements, 0=first element etc|
+|[IsDisplayed](Action-List#isdisplayed)|none|-1=all elements, 0=first element etc|
+|[IsEnabled](Action-List#isenabled)|none|-1=all elements, 0=first element etc|
+|[IsSelected](Action-List#isselected)|none|-1=all elements, 0=first element etc|
 |[NavigateBack](Action-List#navigateback)|none|no of times to perform action|
 |[NavigateForward](Action-List#navigateforward)|none|no or times to perform action|
 |[PageClose](Action-List#pageclose)|none|none|
