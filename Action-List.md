@@ -22,33 +22,33 @@ Here follows a summary of the available actions(sorted alphabetically), followed
 |[BrowerQuit](Action-List#browserquit)|none |none|
 |[Clear](Action-List#clear)|none|-1=all elements, 0=first element etc|
 |[Click](Action-List#click)|none|-1=all elements, 0=first element etc|
-|FindElementsByClass|string representing 'class'|-1=all elements, 0=first element etc|
-|FindElementsByCss|CSS selector|-1=all elements, 0=first element etc|
-|FindElementsById|String representing 'id'|-1=all elements, 0=first element etc|
-|FindElementsByLinkTxt|inner html to exact match|-1=all elements, 0=first element etc|
-|FindElementsByName|String representing 'name' attribute|-1=all elements, 0=first element etc|
-|FindElementsByPartialLinkTxt|inner html to partially match|-1=all elements, 0=first element etc|
-|FindElementsByTagName|String representing tag name|-1=all elements, 0=first element etc|
-|FindElementsByXpath|XPath query|-1=all elements, 0=first element etc|
-|GetAttribute|Attribute to find value of|-1=all elements, 0=first element etc|
-|GetCssValue|CSS property to find value of|-1=all elements, 0=first element etc|
-|GetLocation|none|-1=all elements, 0=first element etc|
-|GetPageSrc|none|none|
-|GetSize|none|-1=all elements, 0=first element etc|
-|GetTagName|none|-1=all elements, 0=first element etc|
-|GetText|none|-1=all elements, 0=first element etc|
-|GetTitle|none|none|
-|GetURL|none|none|
-|IsDisplayed|none|-1=all elements, 0=first element etc|
-|IsEnabled|none|-1=all elements, 0=first element etc|
-|IsSelected|none|-1=all elements, 0=first element etc|
-|NavigateBack|none|no of times to perform action|
-|NavigateForward|none|no or times to perform action|
-|PageClose|none|none|
-|PageGet|URL of page to load|no of times to perform action|
-|RefreshPage|none|no of times to perform action|
-|SendKeys|String representing keystrokes to send|-1=all elements, 0=first element etc|
-|Submit|none|-1=all elements, 0=first element etc|
+|[FindElementsByClass](Action-List#findelementsbyclass)|string representing 'class'|-1=all elements, 0=first element etc|
+|[FindElementsByCss](Action-List#findelementsbycss)|CSS selector|-1=all elements, 0=first element etc|
+|[FindElementsById](Action-List#findelementsbyid)|String representing 'id'|-1=all elements, 0=first element etc|
+|[FindElementsByLinkTxt](Action-List#findelementsbylinktxt)|inner html to exact match|-1=all elements, 0=first element etc|
+|[FindElementsByName](Action-List#findelementsbyname)|String representing 'name' attribute|-1=all elements, 0=first element etc|
+|FindElementsByPartialLinkTxt](Action-List#findelementsbypartialtxt)|inner html to partially match|-1=all elements, 0=first element etc|
+|[FindElementsByTagName](Action-List#findelementsbytagname)|String representing tag name|-1=all elements, 0=first element etc|
+|[FindElementsByXpath](Action-List#findelementsbyxpath)|XPath query|-1=all elements, 0=first element etc|
+|[GetAttribute](Action-List#getattribute)|Attribute to find value of|-1=all elements, 0=first element etc|
+|[GetCssValue](Action-List#getcssvalue)|CSS property to find value of|-1=all elements, 0=first element etc|
+|[GetLocation](Action-List#getlocation)|none|-1=all elements, 0=first element etc|
+|[GetPageSrc](Action-List#getpagesrc)|none|none|
+|[GetSize](Action-List#getsize)|none|-1=all elements, 0=first element etc|
+|[GetTagName](Action-List#gettagname)|none|-1=all elements, 0=first element etc|
+|[GetText](Action-List#gettext)|none|-1=all elements, 0=first element etc|
+|[GetTitle](Action-List#gettitle)|none|none|
+|[GetURL](Action-List#geturl)|none|none|
+|[IsDisplayed](Action-List#getisdisplayed)|none|-1=all elements, 0=first element etc|
+|[IsEnabled](Action-List#getisenabled)|none|-1=all elements, 0=first element etc|
+|[IsSelected](Action-List#getisselected)|none|-1=all elements, 0=first element etc|
+|[NavigateBack](Action-List#navigateback)|none|no of times to perform action|
+|[NavigateForward](Action-List#navigateforward)|none|no or times to perform action|
+|[PageClose](Action-List#pageclose)|none|none|
+|[PageGet](Action-List#pageget)|URL of page to load|no of times to perform action|
+|[RefreshPage](Action-List#refreshpage)|none|no of times to perform action|
+|[SendKeys](Action-List#sendkeys)|String representing keystrokes to send|-1=all elements, 0=first element etc|
+|[Submit](Action-List#submit)|none|-1=all elements, 0=first element etc|
 
 ##Browser Scoped Actions
 ####BrowserQuit
