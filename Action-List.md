@@ -121,8 +121,85 @@ Here follows the list of currently available actions, sorted by scope. It is wor
 ***Returns:*** verification of the page navigated to.  
 
 ##Element Scoped Actions
-####
+In order for the following actions to be succesful a FindElementsBy... action **MUST** have been performed at some point prior to the execution of an element scoped action.
 
+#####Clear
+***Description:*** clears the selected element(s), this action will have no effect if the element(s) selected are not text entry elements e.g. `<input></input>` or `<textArea></textArea>`. If it is a valid element it will clear the value currently held within it.  
+***Input Parameter:*** none  
+***Index:*** which element to clear: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification that the element(s) have been cleared.  
+
+####Click
+***Description:*** Clicks on the selected element(s).  
+***Input Parameter:*** none  
+***Index:*** which element to click: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification that the element(s) have been clicked.  
+
+####GetAttribute
+***Description:*** gets the value of a specified attribute in the current element(s).  
+***Input Parameter:*** string representing the attribute you wish to get the value of i.e. href, class, id, etc  
+***Index:*** which element to get the attribute value of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** The value of the selected attribute.  
+
+####GetCssValue
+***Description:*** Retrieves the value of the specified CSS property of the current element(s).  
+***Input Parameter:*** The name of the CSS property that you wish to find the value of i.e. background, width, margin-top, etc.  
+***Index:*** which element to get the CSS property value of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** The value of the selected CSS property.  
+
+####GetLocation
+***Description:*** retrieves the location of the currently selected element(s).
+***Input Parameter:*** none
+***Index:*** which element to get the location value of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** the location coordinates of the selected element(s).  
+
+####GetSize
+***Description:*** gets the size of the currently selected element(s).  
+***Input Parameter:*** none  
+***Index:*** which element to get the size value of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** The size of the currently selected element(s).  
+
+####GetTagName
+***Description:*** get the tag name of the currently selected element(s).  
+***Input Parameter:*** none  
+***Index:*** which element to get the tag name of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** The tag name of the currently selected element(s).  
+
+####GetText
+***Description:*** retrieve the inner html of the selected element(s).  
+***Input Parameter:*** none  
+***Index:*** which element to get the inner html of: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** The inner html of the currently selected element(s).  
+
+####IsDisplayed
+***Description:*** Checks to see if the currently selected element(s) are displayed or not.  
+***Input Parameter:*** none  
+***Index:*** which element to check: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** true if element is displayed, else false.  
+
+####IsEnabled
+***Description:*** Checks to see if the currently selected element(s) are enabled or not.  
+***Input Parameter:*** none  
+***Index:*** which element to check: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** true if element is enabled, else false.  
+
+####IsSelected
+***Description:*** Checks to see if the currently selected element(s) are selected(in the html sense) or not.  
+***Input Parameter:*** none  
+***Index:*** which element to check: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** true if element is selected, else false.  
+
+####SendKeys
+***Description:*** simulates a human typing text into an element.  
+***Input Parameter:*** the text that you wish to populate the element with.  
+***Index:*** which element to send keystrokes to: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the text sent.  
+
+####Submit
+***Description:*** This will submit a form if the element in question is a form or a form element.  
+***Input Parameter:*** none  
+***Index:*** which element to send keystrokes to: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of submission.
 
 #Summary Table
 |Action Name           |Input Parameter                           |Index                                     |
