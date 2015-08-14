@@ -27,7 +27,7 @@ Here follows a summary of the available actions(sorted alphabetically), followed
 |[FindElementsById](Action-List#findelementsbyid)|String representing 'id'|-1=all elements, 0=first element etc|
 |[FindElementsByLinkTxt](Action-List#findelementsbylinktxt)|inner html to exact match|-1=all elements, 0=first element etc|
 |[FindElementsByName](Action-List#findelementsbyname)|String representing 'name' attribute|-1=all elements, 0=first element etc|
-|[FindElementsByPartialLinkTxt](Action-List#findelementsbypartialtxt)|inner html to partially match|-1=all elements, 0=first element etc|
+|[FindElementsByPartialLinkTxt](Action-List#findelementsbypartiallinktxt)|inner html to partially match|-1=all elements, 0=first element etc|
 |[FindElementsByTagName](Action-List#findelementsbytagname)|String representing tag name|-1=all elements, 0=first element etc|
 |[FindElementsByXpath](Action-List#findelementsbyxpath)|XPath query|-1=all elements, 0=first element etc|
 |[GetAttribute](Action-List#getattribute)|Attribute to find value of|-1=all elements, 0=first element etc|
