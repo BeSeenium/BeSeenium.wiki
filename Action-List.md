@@ -103,10 +103,10 @@ Here follows the list of currently available actions, sorted by scope. It is wor
 ***Returns:*** verification of the element(s) found.  
 
 ####FindElementsByXpath
-***Description:*** 
-***Input Parameter:*** 
-***Index:*** 
-***Returns:*** 
+***Description:*** searches for an element in the current web page using an XPath query.  
+***Input Parameter:*** an [XPath Query](https://en.wikipedia.org/wiki/XPath).  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
 
 ####PageClose
 ***Description:*** closes the current page/tab in the browser, if this is the last page/tab open then it will also close the browser.  
