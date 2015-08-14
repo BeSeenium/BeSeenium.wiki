@@ -25,7 +25,7 @@ Lastly, the order in which you define actions in this URL parameter also defines
 ####[[capabilities(optional)|Capabilities List]]
 `<yourIP>:<portNo>/results?browser=<browser choice>&`**`capabilities=<capabilities list>`**`&addActions=<action list>`  
 This URL parameter defines the browser capabilities if the browser is set to `remote`. The order in which they are defined is important if you want to take advantage of the BrowserStack integration. The capabilities query string takes the form:  
-`key1+value1|key2+value2|...|keyN+valueN|`  
+`key1+value1|key2+value2|...|keyN+valueN`  
 see the [[capabilities|Capabilities List]] page for more details on how to structure the capabilities.
 
 ###Example Tests
