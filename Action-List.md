@@ -57,7 +57,56 @@ Here follows the list of currently available actions, sorted by scope. It is wor
 ***Description:*** retrieve the URL of the current web page.  
 ***Input Parameter:*** none  
 ***Index:*** none, suggest using 0 as a placeholder convention.  
-***Returns:*** The URL of the html document.  
+***Returns:*** The URL of the html document. 
+
+####FindElementsByClass
+***Description:*** searches for elements on the current web page that match the provided 'class' value.  
+***Input Parameter:*** a value matching the class of the element you are searching for i.e. if you are searching for an element '<div class="myDiv"></div>` the value you would use would be: myDiv.  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByCss
+***Description:*** searches for elements on the current web page that match the provided CSS selector.  
+***Input Parameter:*** a value representing a CSS selector as you would use in a css stylesheet. if you are unfamiliar with CSS selectors [here](http://www.w3schools.com/cssref/css_selectors.asp) is an introduction.  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+
+####FindElementsById
+***Description:*** searches for elements on the current web page that match the provided 'id' value.  
+***Input Parameter:*** a value matching the id of the element you are searching for i.e. if you are searching for an element '<div id="myDiv"></div>` the value you would use would be: myDiv.  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByLinkTxt
+***Description:*** Searches for elements on the current web page where the text displayed by the element exactly matches the string provided.  
+***Input Parameter:*** The text to match exactly, i.e. for an element `<div>myDiv<div/>` then the value would be myDiv.  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByName
+***Description:*** Searches for elements on the current web page where the input parameter matches the 'name' attribute of the element.  
+***Input Parameter:*** The name value to search for i.e. for an element `<div name="myDiv"></div>` the value would be myDiv.
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByPartialLinkTxt
+***Description:*** Searches for elements on the current web page where the text displayed by the element partially matches the string provided.  
+***Input Parameter:*** The text to match partially, i.e. for an element `<div>myDiv<div/>` then the value could be my or Div or yDi etc.  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByTagName
+***Description:*** searches for an element in the current web page that has a specific tag name.  
+***Input Parameter:*** the tag name to look for i.e. for an element '<div></div>` the value would be: div  
+***Index:*** which element to return: -1 = all elements, 0 = first element, 1 = second element etc.  
+***Returns:*** verification of the element(s) found.  
+
+####FindElementsByXpath
+***Description:*** 
+***Input Parameter:*** 
+***Index:*** 
+***Returns:*** 
 
 ####PageClose
 ***Description:*** closes the current page/tab in the browser, if this is the last page/tab open then it will also close the browser.  
@@ -72,8 +121,10 @@ Here follows the list of currently available actions, sorted by scope. It is wor
 ***Returns:*** verification of the page navigated to.  
 
 ##Element Scoped Actions
+####
+
 
 #Summary Table
-|Action Name           |Input Parameter                             |Index                                     |
-|----------------------|--------------------------------------------|------------------------------------------|
+|Action Name           |Input Parameter                           |Index                                     |
+|----------------------|------------------------------------------|------------------------------------------|
 |||
