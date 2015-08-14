@@ -13,9 +13,65 @@ Find element actions retrieve a list of elements that meet the criterion the use
 The index may have a different meaning for certain actions so make sure that you know what both the Index and the Input Parameters represenent for a particular action before using it.
 
 #Action List
-Here follows the list of currently available actions, sorted by scope.
+Here follows the list of currently available actions, sorted by scope. It is worth noting that, in general, al values returned are descriptive strings.
 
-##
+##Browser Scoped Actions
+####BrowserQuit
+***Description:*** closes the browser instance.  
+***Input Parameter:*** none  
+***Index:*** does nothing, suggest using 0 as a placeholder convention  
+***Returns:*** verification of browser closing.
+
+####NavigateBack
+***Description:*** This is a navigate back action, it attempts to use the back/forward history to navigate back a specified number of times.  
+***Input Parameter:*** none  
+***Index:*** the number of times to navigate backwards.
+***Returns:*** the number of times navigated backwards and whether the full request was met.
+
+####NavigateForward
+***Description:*** This is a navigate forward action, it attempts to use the back/forward history to navigate forward a specified number of times.  
+***Input Parameter:*** none  
+***Index:*** the number of times to navigate forwards.  
+***Returns:*** the number of times navigated forwards and whether the full request was met.  
+
+####RefreshPage
+***Description:*** Refreshes the page.  
+***Input Parameter:*** none  
+***Index:*** The number of times to refresh the page.  
+***Returns:*** the number of times the page was refreshed.  
+
+##Page Scoped Actions
+####GetPageSrc
+***Description:*** retrieve the HTML source code for the current web page.  
+***Input Parameter:*** none  
+***Index:*** none, suggest using 0 as a placeholder convention.  
+***Returns:*** html source code
+
+####GetTitle
+***Description:*** retrieve the title of the current HTML document.  
+***Input Parameter:*** none  
+***Index:*** none, suggest using 0 as a placeholder convention.  
+***Returns:*** The title of the html document
+
+####GetURL
+***Description:*** retrieve the URL of the current web page.  
+***Input Parameter:*** none  
+***Index:*** none, suggest using 0 as a placeholder convention.  
+***Returns:*** The URL of the html document
+
+####PageClose
+***Description:*** closes the current page/tab in the browser, if this is the last page/tab open then it will also close the browser.
+***Input Parameter:*** none  
+***Index:*** none, suggest using 0 as a placeholder convention.  
+***Returns:*** Verification of the page closing.  
+
+####PageGet
+***Description:*** Navigates to a web page.  
+***Input Parameter:*** URL of the web page to navigate to including the protocol i.e. http:// https://  
+***Index:*** The number of times to load the page.
+***Returns:*** verification of the page navigated to.  
+
+##Element Scoped Actions
 
 #Summary Table
 |Action Name           |Input Parameter                             |Index                                     |
