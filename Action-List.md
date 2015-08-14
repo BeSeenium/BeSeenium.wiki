@@ -203,35 +203,35 @@ In order for the following actions to be succesful a FindElementsBy... action **
 ***Returns:*** verification of submission.
 
 #Summary
-|Action Name                 |Input Parameter                     |Index                                     |
-|----------------------------|------------------------------------|------------------------------------------|
-|BrowerQuit                  ||
-|Clear                       ||
-|Click                       ||
-|FindElementsByClass         ||
-|FindElementsByCss           ||
-|FindElementsById            ||
-|FindElementsByLinkTxt       ||
-|FindElementsByName          ||
-|FindElementsByPartialLinkTxt||
-|FindElementsByTagName       ||
-|FindElementsByXpath         ||
-|GetAttribute                ||
-|GetCssValue                 ||
-|GetLocation                 ||
-|GetPageSrc                  ||
-|GetSize                     ||
-|GetTagName                  ||
-|GetText                     ||
-|GetTitle                    ||
-|GetURL                      ||
-|IsDisplayed                 ||
-|IsEnabled                   ||
-|IsSelected                  ||
-|NavigateBack                ||
-|NavigateForward             ||
-|PageClose                   ||
-|PageGet                     ||
-|RefreshPage                 ||
-|SendKeys                    ||
-|Submit                      ||
+|Action Name                 |Input Parameter                       |Index                                   |
+|----------------------------|--------------------------------------|----------------------------------------|
+|BrowerQuit                  |none                                  |none                                    |
+|Clear                       |none                                  |-1=all elements, 0=first element etc    |
+|Click                       |none                                  |-1=all elements, 0=first element etc    |
+|FindElementsByClass         |string representing 'class'           |-1=all elements, 0=first element etc    |
+|FindElementsByCss           |CSS selector                          |-1=all elements, 0=first element etc    |
+|FindElementsById            |String representing 'id'              |-1=all elements, 0=first element etc    |
+|FindElementsByLinkTxt       |inner html to exact match             |-1=all elements, 0=first element etc    |
+|FindElementsByName          |String representing 'name' attribute  |-1=all elements, 0=first element etc    |
+|FindElementsByPartialLinkTxt|inner html to partially match         |-1=all elements, 0=first element etc    |
+|FindElementsByTagName       |String representing tag name          |-1=all elements, 0=first element etc    |
+|FindElementsByXpath         |XPath query                           |-1=all elements, 0=first element etc    |
+|GetAttribute                |Attribute to find value of            |-1=all elements, 0=first element etc    |
+|GetCssValue                 |CSS property to find value of         |-1=all elements, 0=first element etc    |
+|GetLocation                 |none                                  |-1=all elements, 0=first element etc    |
+|GetPageSrc                  |none                                  |none                                    |
+|GetSize                     |none                                  |-1=all elements, 0=first element etc    |
+|GetTagName                  |none                                  |-1=all elements, 0=first element etc    |
+|GetText                     |none                                  |-1=all elements, 0=first element etc    |
+|GetTitle                    |none                                  |none                                    |
+|GetURL                      |none                                  |none                                    |
+|IsDisplayed                 |none                                  |-1=all elements, 0=first element etc    |
+|IsEnabled                   |none                                  |-1=all elements, 0=first element etc    |
+|IsSelected                  |none                                  |-1=all elements, 0=first element etc    |
+|NavigateBack                |none                                  |no of times to perform action           |
+|NavigateForward             |none                                  |no or times to perform action           |
+|PageClose                   |none                                  |none                                    |
+|PageGet                     |URL of page to load                   |no of times to perform action           |
+|RefreshPage                 |none                                  |no of times to perform action           |
+|SendKeys                    |String representing keystrokes to send|-1=all elements, 0=first element etc    |
+|Submit                      |none                                  |-1=all elements, 0=first element etc    |
