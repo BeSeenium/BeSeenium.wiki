@@ -1,0 +1,1 @@
+Copyright © 2015 [Jan P.C. Hanson](http://jpchanson.jetos.com) & [BeSeen Marketing Ltd](http://www.beseen-marketing.co.uk/)
