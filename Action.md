@@ -1,6 +1,6 @@
 * [AbstractAction](Action#abstractaction)
 * [Actions Currently Implemented](Action#actions-currently-implemented)
- * [beseenium.model.pageActions](Action#beseeniummodelpageActions)
+ * [beseenium.model.pageActions](Action#beseeniummodelpageactions)
  * [beseenium.model.navigateActions](Action#beseeniummodelnavigateactions)
  * [beseenium.model.findElementsActions](Action#beseeniummodelfindelementsactions)
  * [beseenium.model.elementActions](Action#beseeniummodelelementActions)
