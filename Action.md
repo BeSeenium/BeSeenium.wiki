@@ -3,7 +3,7 @@
  * [beseenium.model.pageActions](Action#beseeniummodelpageactions)
  * [beseenium.model.navigateActions](Action#beseeniummodelnavigateactions)
  * [beseenium.model.findElementsActions](Action#beseeniummodelfindelementactions)
- * [beseenium.model.elementActions](Action#beseeniummodelelementActions)
+ * [beseenium.model.elementActions](Action#beseeniummodelelementactions)
 
 #AbstractAction
 All actions are derived from the AbstractAction superclass and **must** implement the method:
