@@ -2,7 +2,10 @@
 - [[Home|Home]]
 - [[User Documentation|User Documentation]]
  - [[WebApi|WebAPI]]
-- [[Dev Documentation|Developer Documentation]]
+- [[Dev Documentation|Backend-Code-Documentation]]
+ - [[Model|Model]]
+ - [[Controller|Controller]]
+ - [[View|View]]
 - <a target="_blank" href="http://jpchanson.github.io/BeSeenium/docs/html/index.html">Class level documentation</a>
 
 ##Useful Links
