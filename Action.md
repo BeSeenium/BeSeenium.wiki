@@ -1,5 +1,9 @@
 * [AbstractAction](Action#abstractaction)
 * [Actions Currently Implemented](Action#actions-currently-implemented)
+ * [beseenium.model.pageActions](Action#beseenium.model.pageActions)
+ * [beseenium.model.navigateActions](Action#beseenium.model.navigateactions)
+ * [beseenium.model.findElementsActions](Action#beseenium.model.findelementsactions)
+ * [beseenium.model.elementActions](Action#beseenium.model.elementActions)
 
 #AbstractAction
 All actions are derived from the AbstractAction superclass and **must** implement the method:
