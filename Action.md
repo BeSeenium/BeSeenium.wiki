@@ -1,3 +1,6 @@
+* [AbstractAction](Action#abstractaction)
+* [Actions Currently Implemented](Action#actions-currently-implemented)
+
 #AbstractAction
 All actions are derived from the AbstractAction superclass and **must** implement the method:
 ```java
