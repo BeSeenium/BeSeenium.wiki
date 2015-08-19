@@ -4,4 +4,4 @@ The Controller is made up of three parts: ActionDataFactory, ActionFactory and A
 
 **[[ActionFactory|ActionFactory]]** - factory method object that creates AbstractAction derived objects. i.e. creates different actions.
 
-**[[Test|ActionController]]** -
+**[[Test|Test]]** - This object, once instantiated, represents a Test; and a Test is made up of a series of Actions to be executed in order.
