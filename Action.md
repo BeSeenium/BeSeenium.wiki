@@ -2,7 +2,7 @@
 * [Actions Currently Implemented](Action#actions-currently-implemented)
  * [beseenium.model.pageActions](Action#beseeniummodelpageactions)
  * [beseenium.model.navigateActions](Action#beseeniummodelnavigateactions)
- * [beseenium.model.findElementsActions](Action#beseeniummodelfindelementsactions)
+ * [beseenium.model.findElementsActions](Action#beseeniummodelfindelementactions)
  * [beseenium.model.elementActions](Action#beseeniummodelelementActions)
 
 #AbstractAction
