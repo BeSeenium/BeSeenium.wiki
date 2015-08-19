@@ -1,6 +1,7 @@
 #Important Pages
 - [[Home|Home]]
 - [[User Documentation|User Documentation]]
+ - [[WebApi|WebAPI]]
 - [[Dev Documentation|Developer Documentation]]
 - <a target="_blank" href="http://jpchanson.github.io/BeSeenium/docs/html/index.html">Class level documentation</a>
 
