@@ -8,3 +8,5 @@ The Controller is contained in the BeSeenium.controller package. It provides fac
 
 ###[[View|View]]
 The View is contained in the BeSeenium.view package, and consists of an embedded [[Jetty servlet container|http://www.eclipse.org/jetty/documentation/current/]] and http server. Using Jetty allows us to provide an easy way to access and distribute data from the backend to any number of users, taking advantage of the inherent servlet concurrency. There is also a URL handler, that takes the query string provided by the user (see [[user docs|User-Documentation]] for more information), splits it up and forwards it on to the appropriate controller methods.
+
+###[[Exception Handling|Exception-Handling]]
