@@ -9,6 +9,7 @@
  - [[Model|Model]]
  - [[Controller|Controller]]
  - [[View|View]]
+ - [[Exceptions|Exception-Handling]]
 - <a target="_blank" href="http://jpchanson.github.io/BeSeenium/docs/html/index.html">Class level documentation</a>
 
 ##Useful Links
