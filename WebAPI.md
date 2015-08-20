@@ -29,3 +29,8 @@ This URL parameter defines the browser capabilities if the browser is set to `re
 see the [[capabilities|Capabilities List]] page for more details on how to structure the capabilities.
 
 ###Example Tests
+lets imagine that we want to do the following test:
+
+```url
+http://localhost:1337/results/?browser=firefox&addActions=PageGet+http://www.google.com+0|FindElementsByName+q+-1|GetTagName++0|BrowserQuit++0
+```
