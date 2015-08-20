@@ -1,1 +1,4 @@
-under construction
+##Structure
+This class contains only one method which is the `void doGet(HttpServletRequest request, HttpResponse response)` servlet service method, it is self contained so as to remain threadsafe, and is responsible for taking a Http GET request passing and it to the [[URLHandler|URLHandler]]. Once the URLHandler has processed the request it returns the results of the request and the Servlet processes this result into an Http response.
+
+If their are any uncaught exceptions this class also catches those and processes them into the response, letting the frontend know something has gone drastically wrong (if they are only caught at this point in the program flow then something **HAS** gone drastically wrong)
