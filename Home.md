@@ -5,4 +5,4 @@ BeSeenium is a browser automation application, merging a Selenium WebDriver back
 This covers the [[WebAPI|WebAPI]] and [[WebUI|WebUI]], gives usage examples and generally covers everything a frontend User needs to know to make full and comfortable use of the BeSeenium project.
 
 ####[[Developer Documentation|Developer Documentation]]
-This covers the code structure, design and all the usual documentation one might need to further develop the BeSeenium project. (**highly incomplete**)
+This covers the code structure, design and all the usual documentation one might need to further develop the BeSeenium project. 
