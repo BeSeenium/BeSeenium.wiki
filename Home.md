@@ -6,3 +6,5 @@ This covers the [[WebAPI|WebAPI]] and [[WebUI|WebUI]], gives usage examples and 
 
 ####[[Developer Documentation|Developer Documentation]]
 This covers the code structure, design and all the usual documentation one might need to further develop the BeSeenium project. 
+
+:)
